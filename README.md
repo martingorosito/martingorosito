@@ -1,6 +1,6 @@
 ## Hi, I'm Martín 👋
 
-I'm a data scientist and biomedical engineer, and a PhD candidate in Engineering Sciences at Oslo Metropolitan
+I'm a data scientist, biomedical engineer, and a PhD candidate in Engineering Sciences at Oslo Metropolitan
 University (Artificial Intelligence Lab). My work is about **explainable machine learning on large health and
 registry data**: survival models, interpretable classifiers and the tools to check whether their explanations can
 be trusted.
