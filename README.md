@@ -5,8 +5,8 @@ University (Artificial Intelligence Lab). My work is about **explainable machine
 registry data**: survival models, interpretable classifiers and the tools to check whether their explanations can
 be trusted.
 
-* 🎓 **PhD thesis (in progress):** *From adolescent pain and psychological distress to work disability:
-  explainable AI for predicting adulthood outcomes*
+* 🎓 **PhD thesis (in progress):** *Explainable machine learning for understanding chronic pain, psychological distress
+  and their co-occurrence in adolescence and their work outcomes in young adulthood*
 * 💼 **Now:** survival and risk models, data-quality pipelines and privacy-safe data access, in lending and
   public-sector data
 * 🧰 Python · scikit-learn · scikit-survival · XGBoost · CatBoost · LightGBM · PyTorch · SHAP / SurvSHAP ·
