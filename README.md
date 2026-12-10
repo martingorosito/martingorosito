@@ -13,6 +13,7 @@ be trusted.
   Tsetlin Machines · SQL · R
 * 🌎 Argentina (remote) · 🗣️ Spanish, English, some Italian, German and Norwegian
 
+[![Website](https://img.shields.io/badge/Website-martingorosito.github.io-0f8f80)](https://martingorosito.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=zNBXs8gAAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1613--7253-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1613-7253)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-gorosito/)
